@@ -28,3 +28,9 @@ resource "random_string" "sailpoint_ibmcloud_asset" {
   special          = true
   override_special = "/@£$"
 }
+
+resource "random_string" "this" {
+  length           = 16
+  special          = true
+  override_special = "/@£$"
+}
